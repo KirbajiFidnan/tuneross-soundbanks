@@ -1,0 +1,504 @@
+{
+  "bank_version": "1.0.0",
+  "verified_date_utc": "2026-12-07",
+  "records": [
+    {
+      "id": "eguitar_fsbs_clean",
+      "name": "FSBS Electric Guitar Clean",
+      "filename": "EGuitarFSBS-clean.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project (FSBS Direct Recording)",
+      "source_page_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "upstream_archive_url": "https://github.com/freepats/electric-guitar-FSBS-clean/releases/download/2026-08-07/EGuitarFSBS-clean-bridge-small-SF2-20260807.7z",
+      "upstream_archive_sha256": "bcea7d4c92a1cc6a26e545a218b34e59037d4bab6cf0fce24396428e6934d69c",
+      "extracted_sf2_sha256": "a58803acd8640a06a0a1a277a16ff4cd2610d9eab5fd6793741db4730c12f594",
+      "extracted_sf2_size_bytes": 10854982,
+      "sf2_info_chunk": {
+        "INAM": "EGuitar Cl. Br. Sm.",
+        "ICRD": "Aug 07, 2026",
+        "ICMT": "http://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "picked_bass_yr",
+      "name": "Picked Electric Bass YR",
+      "filename": "PickedBassYR.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project (YR Bass Recordings)",
+      "source_page_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+      "upstream_archive_url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SF2-20190930.7z",
+      "upstream_archive_sha256": "e6bff767c352cd27de2de8cfff326d0849a76bb38d876075eecd5ffd2dc5afd0",
+      "extracted_sf2_sha256": "b16f6666486f42c6c4bde19a62462f0cda8b0f1d0ce72ad8ec51a557118d03ae",
+      "extracted_sf2_size_bytes": 3527750,
+      "sf2_info_chunk": {
+        "INAM": "Picked Bass YR",
+        "ICRD": "Sep 30, 2019",
+        "ICMT": "http://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "finger_bass_yr",
+      "name": "Fingered Electric Bass YR",
+      "filename": "FingerBassYR.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project (YR Bass Recordings)",
+      "source_page_url": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+      "upstream_archive_url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SF2-20190930.7z",
+      "upstream_archive_sha256": "f5b5cfe04435a9e9037d1f97d515dc596535acf26637db9579d724cd757f179e",
+      "extracted_sf2_sha256": "bd1332696f61c0cb254ce7f202fb6b945ff46ccb1dcdd62e345a50bde3afb165",
+      "extracted_sf2_size_bytes": 4220300,
+      "sf2_info_chunk": {
+        "INAM": "Finger Bass YR",
+        "ICRD": "Sep 30, 2019",
+        "ICMT": "http://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html#BassYR"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "rock_organ",
+      "name": "Rock Organ Emulation",
+      "filename": "RockOrganEmulation.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Roberto / FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SF2-20190715.tar.xz",
+      "upstream_archive_sha256": "5be252317cc511d0d92e94b07e2289540b57e4381ec34b26392e685f9b1d505d",
+      "extracted_sf2_sha256": "994f79822699ca17174641864583ec8d32042c188ec85dcc90c28d29830eddf9",
+      "extracted_sf2_size_bytes": 13625288,
+      "sf2_info_chunk": {
+        "INAM": "Rock organ emulation",
+        "ICRD": "Jul 15, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Organ/electric-organ.html"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "upright_piano_kw",
+      "name": "Upright Piano KW (Kawai Acoustic)",
+      "filename": "UprightPianoKW.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Roberto & Inma Martínez de Miguel (FreePats Project)",
+      "source_page_url": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Piano/UprightPianoKW/UprightPianoKW-small-SF2-20190703.7z",
+      "upstream_archive_sha256": "3bd025e7c2ffa9e6f3f99215ce383c9cebbac991cfbf9be1453cdb4328ec3492",
+      "extracted_sf2_sha256": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+      "extracted_sf2_size_bytes": 9456310,
+      "sf2_info_chunk": {
+        "INAM": "Upright piano KW (small)",
+        "ICRD": "Jul 03, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "old_piano_fb",
+      "name": "Old Piano FB (Vintage Acoustic)",
+      "filename": "OldPianoFB.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Piotr & FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Piano/honky-tonk-piano.html",
+      "upstream_archive_url": "https://github.com/freepats/old-piano-FB/releases/download/2020-04-01/PianoFB-small-SF2-20200401.7z",
+      "upstream_archive_sha256": "e904474b1eb44088e3f508b65b9c387baa72cb58f7734f1495eab4c348cc89ce",
+      "extracted_sf2_sha256": "d67fb5bae04e13a6649e45c476ef3eb28cd475da336940b0a8874837f29d6426",
+      "extracted_sf2_size_bytes": 13537230,
+      "sf2_info_chunk": {
+        "INAM": "Piano FB (small)",
+        "ICRD": "Apr 01, 2020",
+        "ICMT": "http://freepats.zenvoid.org/Piano/honky-tonk-piano.html#PianoFB"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "fm_piano_1",
+      "name": "FM Synthesized Piano #1",
+      "filename": "FM-Piano1.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+      "upstream_archive_url": "https://github.com/freepats/fm-piano1/releases/download/2019-09-16/FM-Piano1-SF2-20190916.7z",
+      "upstream_archive_sha256": "543774e268e00eaf13968c53d9a42eada7f13564e559d51534ed552507c971ad",
+      "extracted_sf2_sha256": "5bbf457fa4ec98b1007fcae75f8e2f7ab39dbddea7a5f49c974059a5efdf7af4",
+      "extracted_sf2_size_bytes": 43783782,
+      "sf2_info_chunk": {
+        "INAM": "FM Synthesized Piano 1",
+        "ICRD": "Sep 16, 2019",
+        "ICMT": "http://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html#FM_Piano1"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_strings_1",
+      "name": "Synth Strings #1",
+      "filename": "SynthStrings1.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+      "upstream_archive_url": "https://github.com/freepats/synth-strings-1/releases/download/2020-05-28/SynthStrings1-SF2-20200528.7z",
+      "upstream_archive_sha256": "1fed457941efbd6e1deca6937d1859db7920946709732265426785e9e11bcf55",
+      "extracted_sf2_sha256": "7df5074a9ca497adfc3b63a3501a9244495dbb3334b05bba00789bf83cfe6cd4",
+      "extracted_sf2_size_bytes": 5910658,
+      "sf2_info_chunk": {
+        "INAM": "Synth Strings 1",
+        "ICRD": "May 28, 2020",
+        "ICMT": "http://freepats.zenvoid.org/Synthesizer/synth-strings.html#SynthStrings1"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_strings_2",
+      "name": "Synth Strings #2",
+      "filename": "SynthStrings2.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-strings.html",
+      "upstream_archive_url": "https://github.com/freepats/synth-strings-2/releases/download/2020-05-28/SynthStrings2-SF2-20200528.7z",
+      "upstream_archive_sha256": "177bc949c6bddda59091594d06495b2ac0615d233a50d0af449a0d8893caa72d",
+      "extracted_sf2_sha256": "31dcd7a7eedf07088f091bc3722ab9fb40d7954d2f9476493195d9990792469e",
+      "extracted_sf2_size_bytes": 9034594,
+      "sf2_info_chunk": {
+        "INAM": "Synth Strings 2",
+        "ICRD": "May 29, 2020",
+        "ICMT": "http://freepats.localhost/Synthesizer/synth-strings.html#SynthStrings2"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "concert_harp",
+      "name": "Concert Harp",
+      "filename": "ConcertHarp.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Versilian Studios LLC & FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/OrchestralStrings/harp.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/OrchestralStrings/ConcertHarp/ConcertHarp-small-SF2-20200702.tar.xz",
+      "upstream_archive_sha256": "04d149bd7446e24ce30874de34077aa81a21a1b8d228e5fa81611fc883b18f71",
+      "extracted_sf2_sha256": "1796607b3c7dc9ce0d98473c33068ea4c20ab3dfda38a44f157ee10bfed6ccb4",
+      "extracted_sf2_size_bytes": 9233446,
+      "sf2_info_chunk": {
+        "INAM": "Concert Harp (small)",
+        "ICRD": "Jul 02, 2020",
+        "ICMT": "http://freepats.zenvoid.org/OrchestralStrings/harp.html#ConcertHarp"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "timpani",
+      "name": "Orchestral Timpani",
+      "filename": "Timpani.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Percussion/orchestral-percussion.html",
+      "upstream_archive_url": "https://github.com/freepats/timpani/releases/download/2024-08-10/Timpani-SF2-20240810.7z",
+      "upstream_archive_sha256": "6a8dff96d9ad109c7ba6155b11f2c2dcc635850cdd43fc1db460f80c45a8e066",
+      "extracted_sf2_sha256": "f4f133d63bca297c98143e95c1f3fe5418a2a51d7b1f4d5470971eec7885d87b",
+      "extracted_sf2_size_bytes": 22569396,
+      "sf2_info_chunk": {
+        "INAM": "Timpani",
+        "ICRD": "Aug 10, 2024",
+        "ICMT": "http://freepats.zenvoid.org/orchestral-percussion.html#Timpani"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "clarinet",
+      "name": "Orchestral Clarinet",
+      "filename": "Clarinet.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Tyler Dence & Kaili Dence (FreePats Project)",
+      "source_page_url": "https://freepats.zenvoid.org/Reed/clarinet.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Reed/Clarinet1/Clarinet-SF2-20190818.tar.xz",
+      "upstream_archive_sha256": "3f06aa4747cf52fb595d5778b147070a2a0213bcea331005e319d8b11d606a5e",
+      "extracted_sf2_sha256": "b5324e7659c2b5994f5e2020e4de3706462bfeec8a79d488f9759eb03aa2ccb9",
+      "extracted_sf2_size_bytes": 7394048,
+      "sf2_info_chunk": {
+        "INAM": "Clarinet",
+        "ICRD": "Aug 18, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Reed/clarinet.html#Clarinet1"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "church_organ",
+      "name": "Church Organ Emulation",
+      "filename": "ChurchOrganEmulation.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Roberto (FreePats Project)",
+      "source_page_url": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SF2-20190924.tar.xz",
+      "upstream_archive_sha256": "ed7f9a144fbe943cf3bcb251055da00e5a667d4a70fa471c42f0624027083c30",
+      "extracted_sf2_sha256": "15b8d2baf6cd996c602040553e1aa30fe3143199c5c91aa5f8a00b51670ed85a",
+      "extracted_sf2_size_bytes": 14455484,
+      "sf2_info_chunk": {
+        "INAM": "Church organ emulation",
+        "ICRD": "Sep 24, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Organ/pipe-organ.html#ChurchOrganEmulation"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "lately_bass",
+      "name": "Lately Bass (FM Synth)",
+      "filename": "LatelyBass.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+      "upstream_archive_url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SF2-20240409.7z",
+      "upstream_archive_sha256": "5af4595187632a98e802893de32456beb6f0f865c20258c3ec35ff890b7f995e",
+      "extracted_sf2_sha256": "466897ab10136f9745d35fffd385f8e0fde41ca4df3a89fb482333038f825028",
+      "extracted_sf2_size_bytes": 3993772,
+      "sf2_info_chunk": {
+        "INAM": "Lately Bass",
+        "ICRD": "Apr 09, 2024"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_fifths",
+      "name": "Synth Fifths Lead",
+      "filename": "SynthFifths.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-lead.html",
+      "upstream_archive_url": "https://github.com/freepats/synth-fifths/releases/download/2020-05-19/SynthFifths-SF2-20200519.7z",
+      "upstream_archive_sha256": "15cae1eae1f4d2abc438dd552df4846f5dd978b85ef2c14f962465e55e5ea0ac",
+      "extracted_sf2_sha256": "470c39bf1368592ff913b5b5ca4381faa9b0d6bec8a968318efc1a30576e9e31",
+      "extracted_sf2_size_bytes": 14405654,
+      "sf2_info_chunk": {
+        "INAM": "Synth Fifths",
+        "ICRD": "May 19, 2020",
+        "ICMT": "http://freepats.zenvoid.org/Synthesizer/synth-lead.html#Fifths"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_pad_choir",
+      "name": "Synth Pad Choir",
+      "filename": "SynthPadChoir.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-pad.html",
+      "upstream_archive_url": "https://github.com/freepats/synth-pad-choir/releases/download/2020-05-16/SynthPadChoir-SF2-20200516.7z",
+      "upstream_archive_sha256": "4a6024721615d15bedff030a7e8259d380fdcef51f2a223961c69dfbbbdb39f1",
+      "extracted_sf2_sha256": "8688e074a15a40f2d9a251f9a642f67f91b1667ba6f4a1e765b9ee7347260c2d",
+      "extracted_sf2_size_bytes": 14381582,
+      "sf2_info_chunk": {
+        "INAM": "Synth Pad Choir",
+        "ICRD": "May 16, 2020",
+        "ICMT": "http://freepats.zenvoid.org/Synthesizer/synth-pad.html#Choir"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_brass_1",
+      "name": "Synth Brass #1",
+      "filename": "SynthBrass1.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Synthesizer/synth-brass.html",
+      "upstream_archive_url": "https://github.com/freepats/synth-brass-1/releases/download/2021-04-26/SynthBrass1-SF2-20210426.7z",
+      "upstream_archive_sha256": "ce2876f93f7c3aded4a163dfa787cb708025023f80aeb01d178799a09f750e8e",
+      "extracted_sf2_sha256": "e75df5c560d54ac57f1c170e2cfc5f771b0f31626d602e3bdd5fa4a2c89c9597",
+      "extracted_sf2_size_bytes": 7418198,
+      "sf2_info_chunk": {
+        "INAM": "Synth Brass 1",
+        "ICRD": "Apr 26, 2021",
+        "ICMT": "http://freepats.zenvoid.org/Synthesizer/synth-brass.html#SynthBrass1"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "synth_percussion",
+      "name": "Synthesizer Percussion",
+      "filename": "SynthesizerPercussion.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Roberto (FreePats Project)",
+      "source_page_url": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SF2-20220718.7z",
+      "upstream_archive_sha256": "6ff6580165061eac3113a9961e1e93860c9af87a82b523a49949f099d6f47ea3",
+      "extracted_sf2_sha256": "b732f685ec460dc18e88a45dd150240d3bf50198d6a09f09483babd6a9fb4c31",
+      "extracted_sf2_size_bytes": 1653770,
+      "sf2_info_chunk": {
+        "INAM": "Synthesizer percussion",
+        "ICRD": "Jul 18, 2022",
+        "ICMT": "http://freepats.zenvoid.org/Percussion/electric-percussion.html#FSynthPercussion"
+      },
+      "archived_docs": [
+        "LICENSE",
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "spanish_classical_guitar",
+      "name": "Spanish Classical Guitar",
+      "filename": "SpanishClassicalGuitar.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Roberto (FreePats Project)",
+      "source_page_url": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Guitar/SpanishClassicalGuitar/SpanishClassicalGuitar-SF2-20190618.7z",
+      "upstream_archive_sha256": "8c192f1fc640a553199a4a43a17ae12354a6a05e3d6aad79bd43b5d29314ff51",
+      "extracted_sf2_sha256": "0d4c08ea8c1c8924b3829084b0c8778f6d6b906f331e44fde51bc159f76b03b9",
+      "extracted_sf2_size_bytes": 19822546,
+      "sf2_info_chunk": {
+        "INAM": "Spanish classical guitar",
+        "ICRD": "Jun 18, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Guitar/acoustic-guitar.html"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "hang_d_minor",
+      "name": "Hang Drum (D Minor)",
+      "filename": "Hang-D-minor.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html",
+      "upstream_archive_url": "https://github.com/freepats/hang-D-minor/releases/download/2022-03-30/Hang-D-minor-SF2-20220330.7z",
+      "upstream_archive_sha256": "72dfe7c1e95898a74bcfb18c58ae4aae6e275454f3f677b163ede8255cac4bfe",
+      "extracted_sf2_sha256": "6148308e484754c6a5468b344e46ed7b118ae73e12cb20231e2425e2beeef7f5",
+      "extracted_sf2_size_bytes": 26435672,
+      "sf2_info_chunk": {
+        "INAM": "Hang D minor",
+        "ICRD": "Mar 30, 2022",
+        "ICMT": "http://freepats.zenvoid.org/ChromaticPercussion/hang.html"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "kalimba",
+      "name": "Kalimba",
+      "filename": "Kalimba.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Xavimart (Javier) & FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Ethnic/kalimba.html",
+      "upstream_archive_url": "https://freepats.zenvoid.org/Ethnic/Kalimba/Kalimba-SF2-20190723.tar.xz",
+      "upstream_archive_sha256": "c391c9c9ed4e91f33843383d6ffefe785d99acfa9594d9fc1945afba4b582476",
+      "extracted_sf2_sha256": "8232588e69ca4554f52bd9336099c45d2ca18bd8bc01b2efde8016bfee2db978",
+      "extracted_sf2_size_bytes": 9889978,
+      "sf2_info_chunk": {
+        "INAM": "Kalimba",
+        "ICRD": "Jul 23, 2019",
+        "ICMT": "http://freepats.zenvoid.org/Ethnic/kalimba.html"
+      },
+      "archived_docs": [
+        "readme.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "world_percussion",
+      "name": "World Percussion",
+      "filename": "WorldPercussion.sf2",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Versilian Studios LLC & FreePats Project",
+      "source_page_url": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html",
+      "upstream_archive_url": "https://github.com/freepats/world-percussion/releases/download/2020-09-05/WorldPercussion-SF2-20200905.7z",
+      "upstream_archive_sha256": "5d72c35572259804091657e094fb094c4ee45ffd4bc37f1708878ef6cfeeb129",
+      "extracted_sf2_sha256": "0a848e8cb3df5ba9f2720093267fdc4edf9d8512a1a367f7a0365440cb629103",
+      "extracted_sf2_size_bytes": 9256408,
+      "sf2_info_chunk": {
+        "INAM": "World percussion",
+        "ICRD": "Sep 05, 2020",
+        "ICMT": "http://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html"
+      },
+      "archived_docs": [
+        "LICENSE.txt",
+        "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    }
+  ]
+}
