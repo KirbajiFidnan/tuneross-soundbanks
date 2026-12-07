@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.0.0",
+  "bank_version": "1.1.0",
   "verified_date_utc": "2026-12-07",
   "records": [
     {
@@ -497,6 +497,48 @@
       "archived_docs": [
         "LICENSE.txt",
         "README.txt"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "vsco2_strings_ensemble",
+      "name": "VSCO2 Acoustic Strings Ensemble (5 Presets)",
+      "filename": "VSCO2-Strings-Ensemble.sf2",
+      "packed_filename": "VSCO2-Strings-Ensemble.sf2.flac",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Versilian Studios LLC (Sam Gossner & Simon Dalzell)",
+      "source_page_url": "https://github.com/sgossner/VSCO-2-CE",
+      "upstream_archive_url": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ",
+      "packed_flac_sha256": "0642b585effdc14fe6d45cc0fbe532ed522a814f435729cf2faf8a62c1b55b83",
+      "packed_flac_size_bytes": 85252250,
+      "extracted_sf2_sha256": "6301af3eb71840fadb8537cee5f4a87809c1964054dd28cb0cd5dd247f302b98",
+      "extracted_sf2_size_bytes": 214173626,
+      "built_with": "Tuneross sf2pack (SFZ -> SF2 v2.01 + lossless FLAC)",
+      "archived_docs": [
+        "LICENSE",
+        "README.md"
+      ],
+      "verified_date_utc": "2026-12-07"
+    },
+    {
+      "id": "vsco2_strings_articulations",
+      "name": "VSCO2 Acoustic Strings Articulations (10 Presets)",
+      "filename": "VSCO2-Strings-Articulations.sf2",
+      "packed_filename": "VSCO2-Strings-Articulations.sf2.flac",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Versilian Studios LLC (Sam Gossner & Simon Dalzell)",
+      "source_page_url": "https://github.com/sgossner/VSCO-2-CE",
+      "upstream_archive_url": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ",
+      "packed_flac_sha256": "38625742eff7983ff6a8411788f8429e434951a74e088093bc5f4e95be00221a",
+      "packed_flac_size_bytes": 27166660,
+      "extracted_sf2_sha256": "dcac4df19b01aeb4cfe068dcf62289d2f1503e9987ccf4857023ad8c7a61bd8c",
+      "extracted_sf2_size_bytes": 128918148,
+      "built_with": "Tuneross sf2pack (SFZ -> SF2 v2.01 + lossless FLAC)",
+      "archived_docs": [
+        "LICENSE",
+        "README.md"
       ],
       "verified_date_utc": "2026-12-07"
     }

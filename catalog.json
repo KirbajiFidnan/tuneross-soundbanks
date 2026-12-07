@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.0.0",
+  "bank_version": "1.1.0",
   "description": "Official Tuneross Soundbank catalog. All included SoundFonts are verified first-party CC0 1.0 Public Domain releases.",
   "entries": [
     {
@@ -309,6 +309,34 @@
       "license": "CC0-1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html"
+    },
+    {
+      "id": "vsco2_strings_ensemble",
+      "name": "VSCO2 Acoustic Strings Ensemble (5 Presets)",
+      "filename": "VSCO2-Strings-Ensemble.sf2",
+      "category": "Strings & Orchestral",
+      "version": "1.1.0",
+      "sha256": "0642b585effdc14fe6d45cc0fbe532ed522a814f435729cf2faf8a62c1b55b83",
+      "size_bytes": 85252250,
+      "download_url": "https://raw.githubusercontent.com/KirbajiFidnan/tuneross-soundbanks/main/packs/VSCO2-Strings-Ensemble.sf2.flac",
+      "author": "Versilian Studios LLC (Sam Gossner & Simon Dalzell)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE"
+    },
+    {
+      "id": "vsco2_strings_articulations",
+      "name": "VSCO2 Acoustic Strings Articulations (10 Presets)",
+      "filename": "VSCO2-Strings-Articulations.sf2",
+      "category": "Strings & Orchestral",
+      "version": "1.1.0",
+      "sha256": "38625742eff7983ff6a8411788f8429e434951a74e088093bc5f4e95be00221a",
+      "size_bytes": 27166660,
+      "download_url": "https://raw.githubusercontent.com/KirbajiFidnan/tuneross-soundbanks/main/packs/VSCO2-Strings-Articulations.sf2.flac",
+      "author": "Versilian Studios LLC (Sam Gossner & Simon Dalzell)",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://github.com/sgossner/VSCO-2-CE"
     }
   ]
 }
